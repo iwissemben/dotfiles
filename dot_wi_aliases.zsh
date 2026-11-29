@@ -19,7 +19,7 @@ alias wi_brew_log="cat /tmp/wi_brew_maintain.log" # View background maintenance 
 # Smart Brew Dump: Updates the Brewfile and syncs it with chezmoi automatically
 wi_brew_dump() {
     echo "📊 Updating Brewfile inventory..."
-    brew bundle dump --describe --force --file=~/Brewfile
+    brew bundle dump --force --file=~/Brewfile
     echo "🏠 Syncing Brewfile with chezmoi..."
     chezmoi add ~/Brewfile
     echo "📦 Staging Brewfile in git..."
