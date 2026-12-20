@@ -10,6 +10,7 @@ Aerospace is a tiling window manager for macOS.
 - [Window Management (HBDG)](#window-management-hbdg)
 - [Layouts & Utilities](#layouts--utilities)
 - [Service Mode](#service-mode)
+- [Multi-Monitor Setup](#multi-monitor-setup)
 - [Automatic Application Routing](#automatic-application-routing)
 - [Common Workflows & Examples](#common-workflows--examples)
   - [1. Flipping Layout Orientations](#1-flipping-layout-orientations-horizontal--vertical)
@@ -27,7 +28,7 @@ Aerospace is a tiling window manager for macOS.
 |---|---|
 | `Cmd + <1-6, 9>` | Switch to workspaces (1_Browse, 2_Develop, 3_Execute, 4_Read, 5_Communicate, 6_Relax, 9_Experiment). |
 | `Cmd + Alt + <1-6, 9>` | Move the focused window to the specified workspace. |
-| `Cmd + Alt + Shift + d/g` | Move current workspace to the previous (d) or next (g) monitor. |
+| `Cmd + Alt + d/g` | Move current workspace to the previous (d) or next (g) monitor. |
 
 ### Window Management (HBDG)
 
@@ -60,6 +61,14 @@ Enter Service Mode by pressing `Alt + Shift + c`. Once in Service Mode, use the 
 | `d` | Toggle Aerospace enable/disable and return to main mode. |
 | `Backspace` | Close all windows but the current one and return to main mode. |
 
+### Multi-Monitor Setup
+
+No workspaces are force-assigned to specific monitors, so every workspace can move freely between displays:
+
+- **Default screen:** Set your primary screen in **macOS System Settings → Displays → Use as → Main display**. After a reboot or AeroSpace restart, all workspaces start on that display.
+- **Move a workspace anytime:** Press `Cmd + Alt + d` (previous monitor) or `Cmd + Alt + g` (next monitor). The workspace stays on that monitor for the rest of the session.
+- **Check connected displays:** Run `aerospace list-monitors`.
+
 ### Automatic Application Routing
 
 - **1_Browse**: Brave, Chrome
@@ -90,7 +99,7 @@ Enter Service Mode by pressing `Alt + Shift + c`. Once in Service Mode, use the 
 - **Workflow**:
   1. Focus the window and press `Cmd + Alt + 3` to send it to workspace `3_Execute`.
   2. Press `Cmd + 3` to switch to `3_Execute`.
-  3. Press `Cmd + Alt + Shift + g` (next monitor) or `Cmd + Alt + Shift + d` (previous monitor) to move the workspace to the desired physical display.
+  3. Press `Cmd + Alt + g` (next monitor) or `Cmd + Alt + d` (previous monitor) to move the workspace to the desired physical display.
 
 #### 4. Focused Deep Dive (Fullscreen & Floating)
 - **Scenario**: You need to temporarily focus on logs or a large diff, or un-tile a dialog window.

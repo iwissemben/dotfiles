@@ -58,9 +58,9 @@ on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
     cmd-alt-6 = 'move-node-to-workspace 6_Relax'
     cmd-alt-9 = 'move-node-to-workspace 9_Experiment'
 
-    # --- Monitor Transfers (Cmd + Alt + Shift + D/G) ---
-    cmd-alt-shift-d = 'move-workspace-to-monitor --wrap-around prev'
-    cmd-alt-shift-g = 'move-workspace-to-monitor --wrap-around next'
+    # --- Monitor Transfers (Cmd + Alt + D/G) ---
+    cmd-alt-d = 'move-workspace-to-monitor --wrap-around prev'
+    cmd-alt-g = 'move-workspace-to-monitor --wrap-around next'
 
     # --- JUXTAPOSED LAYOUT CONTROLS ---
     # F = Floating (Quick toggle for window capture/release)
@@ -92,14 +92,9 @@ on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
     backspace = ['close-all-windows-but-current', 'mode main']
 
 # --- MONITOR ASSIGNMENT ---
-[workspace-to-monitor-force-assignment]
-    1_Browse      = 'main'
-    2_Develop     = 'main'
-    3_Execute     = ['tertiary', 'secondary']
-    4_Read        = 'secondary'
-    5_Communicate = 'secondary'
-    6_Relax       = 'main'
-    9_Experiment  = 'main'
+# Intentionally omitted so every workspace can move freely between monitors
+# with Cmd + Alt + d/g. All workspaces start on macOS's Main display.
+# (System Settings -> Displays -> Use as -> Main display)
 
 # --- APPLICATION ROUTING RULES ---
 
